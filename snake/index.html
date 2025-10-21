@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8-Bit 贪吃蛇</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-header">
+            <h1 class="title">🐍 贪吃蛇 🐍</h1>
+            <div class="score-board">
+                <div class="score">
+                    <span class="label">得分:</span>
+                    <span id="score" class="value">0</span>
+                </div>
+                <div class="high-score">
+                    <span class="label">最高分:</span>
+                    <span id="highScore" class="value">0</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-wrapper">
+            <canvas id="gameCanvas"></canvas>
+            <div id="gameOver" class="game-over hidden">
+                <h2>游戏结束!</h2>
+                <p>你的得分: <span id="finalScore">0</span></p>
+                <button id="restartBtn" class="pixel-btn">重新开始</button>
+            </div>
+            <div id="startScreen" class="start-screen">
+                <h2>准备开始!</h2>
+                <p class="instructions">使用方向键控制蛇的移动</p>
+                <p class="instructions">吃食物得分，不要撞墙或咬到自己!</p>
+                <button id="startBtn" class="pixel-btn">开始游戏</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <p>使用 ← ↑ → ↓ 方向键控制</p>
+            <p>按 <kbd>空格</kbd> 暂停/继续</p>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
